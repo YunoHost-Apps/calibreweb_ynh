@@ -7,7 +7,7 @@ name = "Calibre-web"
 description.en = "Browsing, reading and downloading eBooks using a Calibre database"
 description.fr = "Explorer, lire et télécharger des eBooks à partir d'une base de données Calibre"
 
-version = "0.96.27~ynh3"
+version = "0.96.27~ynh4"
 
 maintainers = ["Krakinou"]
 
@@ -78,17 +78,17 @@ ram.runtime = "200M"
     autoupdate.strategy = "latest_github_release"
 
     [resources.sources.kepubify]
-    arm64.url = "https://github.com/pgaskin/kepubify/releases/download/v5.0.0/kepubify-linux-arm64"
-    arm64.sha256="6d6b44725f3161f3fa9f364c3c7cabd810a67e90420e18c84fe9f366c80d6782"
+    arm64.url = "https://github.com/pgaskin/kepubify/releases/download/v5.1.0/kepubify-linux-arm64"
+    arm64.sha256="00d160e8601864c61bf8a951529790ad67adcc60fecf3cb3953fd004f33eafd2"
 
-    armhf.url="https://github.com/pgaskin/kepubify/releases/download/v5.0.0/kepubify-linux-arm"
-    armhf.sha256="57aa3e1a2d8e30af2ebce70e4c203889ee2b66d4b97c9d88a24b6f40b0de26a5"
+    armhf.url="https://github.com/pgaskin/kepubify/releases/download/v5.1.0/kepubify-linux-arm"
+    armhf.sha256="24df632adb0bfc5dffc674f5e0dc9987ee9d22d80db7f5ab68a01ac1d443b261"
 
-    i386.url="https://github.com/pgaskin/kepubify/releases/download/v5.0.0/kepubify-linux-32bit"
-    i386.sha256="ebcc4d70b45d4995fc4022880ccfa11dc28f0c826953f814737a2d8f59570ddf"
+    i386.url="https://github.com/pgaskin/kepubify/releases/download/v5.1.0/kepubify-linux-32bit"
+    i386.sha256="30e0674a9fce2e3c6f96a4693b7c6f430be68e3e65eeb8675c084d9b8dc55722"
 
-    amd64.url="https://github.com/pgaskin/kepubify/releases/download/v5.0.0/kepubify-linux-64bit"
-    amd64.sha256="cb77fe364f780feea8de4586600f7160c7516586c21d9a80b1504c6630389069"
+    amd64.url="https://github.com/pgaskin/kepubify/releases/download/v5.1.0/kepubify-linux-64bit"
+    amd64.sha256="d66472624f07902b06cbf5ea6d92f23901171010586574ff11a58ba0436a0337"
 
     autoupdate.upstream = "https://github.com/pgaskin/kepubify"
     autoupdate.strategy = "latest_github_release"
