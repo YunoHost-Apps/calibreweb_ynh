@@ -7,7 +7,7 @@ name = "Calibre-web"
 description.en = "Browsing, reading and downloading eBooks using a Calibre database"
 description.fr = "Explorer, lire et télécharger des eBooks à partir d'une base de données Calibre"
 
-version = "0.96.27~ynh4"
+version = "0.96.27~ynh5"
 
 maintainers = ["Krakinou"]
 
@@ -17,7 +17,7 @@ admindoc = "https://github.com/janeczku/calibre-web/wiki"
 code = "https://github.com/janeczku/calibre-web"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
