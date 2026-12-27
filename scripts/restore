@@ -3,7 +3,6 @@
 source ../settings/scripts/_common.sh
 source /usr/share/yunohost/helpers
 
-
 #=================================================
 # RESTORE THE NGINX CONFIGURATION
 #=================================================
@@ -25,7 +24,6 @@ ynh_script_progression "Restoring Kepubify..."
 
 ynh_restore "/opt/kepubify/$app"
 
-
 #=================================================
 # RESTORE USER RIGHTS
 #=================================================
@@ -44,7 +42,6 @@ ynh_script_progression "Reinstalling pip requirements..."
 if [ -d "${install_dir}/venv" ] ; then
 	ynh_safe_rm "${install_dir}/venv"
 fi
-
 
 pushd "$install_dir"
 # Skip pip because of: https://github.com/YunoHost/issues/issues/1960
@@ -138,8 +135,6 @@ fi
 ynh_systemctl --action=restart --service=fail2ban
 
 #=================================================
-# GENERIC FINALIZATION
-#=================================================
 # RELOAD NGINX
 #=================================================
 ynh_script_progression "Reloading nginx web server..."
@@ -151,14 +146,10 @@ ynh_systemctl --service=nginx --action=reload
 #=================================================
 ynh_script_progression "Starting a systemd service..."
 
-ynh_systemctl --service=$app --action="start" --wait_until="Starting Gevent server on" -t 120
+ynh_systemctl --service=$app --action="start"
 
 #=================================================
 # END OF SCRIPT
 #=================================================
-ynh_script_progression "Restoration completed for $app"
 
-#=================================================
-# WARNING FOR READ ACCESS
-#=================================================
-ynh_print_warn "Please, give required access to $app user to the $calibre_dir folder."
+ynh_script_progression "Restoration completed for $app"

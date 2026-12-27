@@ -19,18 +19,6 @@ ynh_script_progression "Stopping and removing the systemd service..."
 
 ynh_config_remove_systemd
 
-
-#=================================================
-# REMOVE DATA DIR
-#=================================================
-
-# Remove the data directory if --purge option is used
-if [ "${YNH_APP_PURGE:-0}" -eq 1 ]
-then
-	ynh_script_progression "Removing app data directory..."
-	ynh_safe_rm "$calibre_dir"
-fi
-
 #=================================================
 # REMOVE KEPUBIFY DIR
 #=================================================
